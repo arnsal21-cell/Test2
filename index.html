@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p>Click here to see a cow</p>
+<style>
+  .hidden {
+    display: none;
+  }
+</style>
+
+<img id="cowImage" src="cow.jpg" class="hidden">
+<button onclick="showImage('cowImage')">Show cow</button>
+
+<img id="mooImage" src="moo.jpg" class="hidden">
+<button onclick="showImage('mooImage')">Show a different cow</button>
+
+<img id="babyImage" src="baby.jpg" class="hidden">
+<button onclick="showImage('babyImage')">Show a baby cow</button>
+
+<script>
+  function showImage(imageId) {
+    document.getElementById(imageId).classList.remove("hidden");
+  }
+</script>
+
+<p id="demo2"> Click this button to hear a joke!</p>
+
+<button type="button" onclick='document.getElementById("demo2").innerHTML = "Ground beef!"'>What do you call a cow no legs?</button><br>
+<button type="button" onclick='document.getElementById("demo2").innerHTML = "holy cow!"'>What do you call a cow that goes to church?</button><br>
+<button type="button" onclick='document.getElementById("demo2").innerHTML = "A porkchop!"'>What do you call a pig that specializes in cutting trees?</button><br>
+<p id="demo3"> Im off to go get some milk</p>
+
+<button type="button" onclick="document.getElementById('demo3').style.display='none'">(Get some milk)</button><br>
+
+<p id="demo" style="display:none">(Im back with the milk!)</p>
+<button type="button" onclick="document.getElementById('demo3').style.display='block'">(Return)</button>
+<p id="demo4"> Lets play hide and seek!</p>
+
+<button type="button" onclick="document.getElementById('demo4').style.display='none'">(hide)</button><br>
+<p id="demo5" style="display:none">(Aww you found me!)</p>
+<button type="button" onclick="document.getElementById('demo5').style.display='block'">(Find him)</button>
+
+<p id="demo6"> Im running away!</p>
+
+<button type="button" onclick="document.getElementById('demo6').style.display='none'">(Let him get a headstart)</button><br>
+<p id="demo7" style="display:none">(how did you still catch me?!)</p>
+<button type="button" onclick="document.getElementById('demo7').style.display='block'">(Find him)</button>
+
+</body>
+</body>
+</html>
